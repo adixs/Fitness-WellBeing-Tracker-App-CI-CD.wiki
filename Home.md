@@ -5,6 +5,13 @@ ITBNM-2211-0101
 Full document - 
 [Fitness WellBeing Tracker App Documentation.pdf](https://github.com/user-attachments/files/19824321/Fitness.WellBeing.Tracker.App.Documentation.pdf)
 
+Firebase Host
+https://fitness-app-586a8.web.app/ 
+
+Demo Link
+https://youtu.be/CLFqpkoQ7PU?si=l6TLRShS8EZk70YL 
+
+
 
 This is a fitness tracking Micro SaaS app built using React Native (Expo) and Firebase. It helps users log workouts, track their fitness progress, and view stats like calories burned and total workout time. The app is deployed using Firebase Hosting, and updates are automated using GitHub Actions.
 
